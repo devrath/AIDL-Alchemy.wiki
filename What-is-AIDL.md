@@ -15,6 +15,6 @@
 * All the primitive types like `int`, `char`, `boolean`, `long`, and so on...
 * `String`
 * `CharSequence`
-* List<Supported data type> 
-* Map<Supported data type> 
-* Generic maps, such as Map<String,Integer> are not supported.
+* `List<Supported data type>` 
+* `Map<Supported data type>`
+* `Generic maps`, such as `Map<String,Integer>` are not supported.
