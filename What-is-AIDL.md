@@ -12,4 +12,9 @@
 * If you want to share the data from your application so that other applications access it.
 
 ## `The data types supported by AIDL`
-
+* All the primitive types like `int`, `char`, `boolean`, `long`, and so on...
+* `String`
+* `CharSequence`
+* List<Supported data type> 
+* Map<Supported data type> 
+* Generic maps, such as Map<String,Integer> are not supported.
